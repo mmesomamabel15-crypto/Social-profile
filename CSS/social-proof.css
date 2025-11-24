@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+:root {
+--Very-Dark-Magenta: hsl(300, 43%, 22%);
+--soft-Pink: hsl(333, 80%, 67%);
+
+--Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+--Light-Grayish-Magenta: hsl(300, 24%, 96%);
+--White: hsl(0, 0%, 100%);
+}
+
+#first {
+    width: 90%;
+
+    background-image: url(/RESOURCES/images/bg-pattern-top-desktop.svg);
+    background-repeat: no-repeat;
+    margin: 100px 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.user-lovers {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.user-lovers h1 {
+    color: var(--Very-Dark-Magenta);
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.user-lovers p {
+    color: var(--Dark-Grayish-Magenta);
+    line-height: 1.5;
+
+}
+
+.overall {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.second-div {
+    /* border: 2px solid green; */
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+
+}
+
+.second-div-1 {
+   margin-right: 100px;
+}
+
+
+.second-div-2 {
+    margin-left: 40px;
+    margin-right: 50px;
+}  
+
+.second-div-3 {
+    margin-left: 90px;
+    margin-right: 0px;
+}
+
+.reviews {
+    background-color: var(--Light-Grayish-Magenta);
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    border-radius: 10%;
+    padding: 20px;
+}
+
+
+
+#second {
+    width: 90%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    background-image: url(/RESOURCES/images/bg-pattern-bottom-desktop.svg);
+    background-repeat: no-repeat;
+    margin: 100px 100px;
+    gap: 35px;
+}
+
+.Buyers {
+   width: 30%;
+
+   background-color: var(--Very-Dark-Magenta);
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+    padding: 30px 40px;
+    border-radius: 10px;
+    color: var(--White);
+}
+
+.colton {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 20px;
+    
+}
+
+.colton img {
+    width: 20%;
+    border-radius: 100%;
+}
+
+.irene {
+    
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 20px;
+   
+}
+
+
+.irene img {
+    width: 20%;
+    border-radius: 100%;
+}
+
+.anne {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 20px;
+}
+
+.anne img {
+    width: 20%;
+    border-radius: 100%;
+}
+
+.buyers-one {
+    margin-top: 0px;
+}
+
+.buyers-two {
+    margin-top: 30px;
+}
+
+.buyers-three {
+    margin-top: 70px;
+}
+
+.note h4 {
+    color: var(--Light-Grayish-Magenta);
+}
+
+.note p {
+    color: var(--soft-Pink);
+}
+
+@media screen and (max-width: 480px) {
+    #first {
+       width: 100%;
+       display: flex;
+       flex-direction: column;
+       gap: unset;
+       margin: 0px 0px;
+    }
+
+    .user-lovers {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .user-lovers h1 {
+        text-align: center;
+    }
+
+    .user-lovers p {
+        width: 100%;
+        text-align: center;
+    }
+
+    .overall {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px;
+    }
+
+    .second-div {
+       display: flex;
+       flex-direction: column;
+    }
+
+    .second-div-1 {
+        margin-right: 0px;
+    }
+
+    .second-div-2 {
+        margin-left: 70px;
+        margin-right: 40px;
+        
+    }
+
+    .second-div-3 {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    
+    .reviews {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        gap: unset;
+        padding: 20px 100px;
+    }
+
+
+}
